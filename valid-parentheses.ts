@@ -17,6 +17,7 @@ function isValid(s: string): boolean {
   return parenthesis.length == 0 ? true : false;
 }
 
+console.log(isValid(")))))")); // false
 console.log(isValid("[(}")); // false
 console.log(isValid("[(")); // false
 console.log(isValid("[")); // false
